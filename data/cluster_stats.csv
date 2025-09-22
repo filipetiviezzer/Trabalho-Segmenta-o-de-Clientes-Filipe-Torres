@@ -1,0 +1,5 @@
+,Recency,Recency,Recency,Frequency,Frequency,Frequency,Monetary,Monetary,Monetary,AvgDaysBetweenOrders,AvgDaysBetweenOrders,AvgDaysBetweenOrders,AvgTicket,AvgTicket,AvgTicket
+,mean,median,count,mean,median,count,mean,median,count,mean,median,count,mean,median,count
+cluster,,,,,,,,,,,,,,,
+0,92.5,51.0,4336,4.27,2.0,4336,1998.56,673.86,4336,61.03,39.78,4336,382.13,293.57,4336
+1,163.5,163.5,2,1.5,1.5,2,122828.05,122828.05,2,121.89,121.89,2,80709.92,80709.92,2
